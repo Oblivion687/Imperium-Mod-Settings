@@ -1,6 +1,9 @@
 # Imperium-Mod-Settings
 Settings for Ark Imperium Server Mod
+
 [RepairStations]
+
+
 PrimitiveRange=3000
 
 PrimitiveRepairInterval=5
@@ -50,6 +53,7 @@ TekRepairShips=true
 TekShipFullRepair=true
 
 [DragontopiaBuffs]
+
 
 EnablePyraxus=true
 
@@ -149,7 +153,9 @@ ZuffinCraftInterval=20
 
 ZuffinCraftAmount=1
 
+
 [EvolvingTools]
+
 
 AutoLearnRecipes=true
 
@@ -173,7 +179,9 @@ SpearLifesteal=0.1
 
 SpearLifestealMax=100
 
+
 [TurretOverhaul]
+
 
 TekTurretsNeedNoShards=true
 
